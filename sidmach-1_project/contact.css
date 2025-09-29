@@ -1,0 +1,259 @@
+/* contact.css */
+
+.contact-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start; /* Align to top, not center, to allow content flow */
+    justify-content: center;
+    padding: 10rem 2rem 5rem; /* Adjust padding for fixed header and footer */
+    background: #f9f9f9;
+}
+
+.contact-container {
+    background: #fff;
+    padding: 4rem;
+    border-radius: .8rem;
+    box-shadow: var(--box-shadow);
+    width: 100%;
+    max-width: 100rem; /* Wider container for contact page */
+    text-align: center;
+}
+
+.contact-container .heading {
+    text-align: center;
+    padding-bottom: 2rem;
+    color: var(--black);
+    font-size: 3.5rem;
+}
+
+.contact-container .heading span {
+    background: var(--orange);
+    color: #fff;
+    display: inline-block;
+    padding: .5rem 3rem;
+    clip-path: polygon(100% 0, 93% 50%, 100% 99%, 0% 100%, 7% 50%, 0% 0%);
+}
+
+.contact-content {
+    display: flex;
+    flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+    gap: 3rem;
+    margin-top: 3rem;
+    justify-content: center; /* Center content when wrapped */
+}
+
+.contact-info,
+.contact-form-main {
+    flex: 1 1 45rem; /* Allow elements to grow/shrink, min-width 45rem */
+    padding: 3rem;
+    border-radius: .8rem;
+    background: #fcfcfc;
+    box-shadow: var(--box-shadow);
+    text-align: left;
+}
+
+.contact-info h3,
+.contact-form-main h3 {
+    font-size: 2.5rem;
+    color: var(--black);
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.contact-info p {
+    font-size: 1.6rem;
+    color: var(--light-color);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.contact-info .info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.contact-info .info-item i {
+    font-size: 2rem;
+    color: var(--orange);
+    margin-right: 1.5rem;
+    width: 2.5rem; /* Fixed width for consistent alignment */
+    text-align: center;
+}
+
+.contact-info .info-item p {
+    margin: 0; /* Reset margin for paragraphs inside info-item */
+    font-size: 1.7rem;
+    color: var(--black);
+}
+
+.contact-info .share {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.contact-info .share a {
+    height: 4.5rem;
+    width: 4.5rem;
+    line-height: 4.5rem;
+    border-radius: .5rem;
+    font-size: 2rem;
+    color: #fff;
+    background: var(--black);
+    margin: 0 .3rem;
+    transition: .2s linear;
+}
+
+.contact-info .share a:hover {
+    background: var(--orange);
+}
+
+.contact-form-main .input-group {
+    margin-bottom: 2rem;
+}
+
+.contact-form-main .input-group label {
+    display: block;
+    font-size: 1.6rem;
+    color: var(--black);
+    margin-bottom: .8rem;
+    font-weight: 500;
+}
+
+.contact-form-main .input-group input[type="text"],
+.contact-form-main .input-group input[type="email"],
+.contact-form-main .input-group textarea {
+    width: 100%;
+    padding: 1.2rem 1.5rem;
+    font-size: 1.6rem;
+    border: 1px solid var(--border);
+    border-radius: .5rem;
+    color: var(--black);
+    background: #fcfcfc;
+    text-transform: none; /* Override global capitalize for inputs */
+    resize: vertical; /* Allow vertical resizing for textarea */
+    min-height: 5rem;
+}
+
+.contact-form-main .input-group textarea {
+    min-height: 15rem; /* Larger default height for message */
+}
+
+.contact-form-main .input-group input:focus,
+.contact-form-main .input-group textarea:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 .2rem rgba(255, 120, 0, 0.2);
+}
+
+.contact-form-main .btn {
+    width: 100%;
+    padding: 1.5rem;
+    font-size: 2rem;
+    background: var(--orange);
+    color: #fff;
+    border: none;
+    border-radius: .5rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.contact-form-main .btn:hover {
+    background: #e26b02;
+}
+
+.map-container {
+    margin-top: 4rem;
+    padding: 3rem;
+    border-radius: .8rem;
+    background: #fcfcfc;
+    box-shadow: var(--box-shadow);
+}
+
+.map-container .map-heading {
+    font-size: 2.5rem;
+    color: var(--black);
+    margin-bottom: 2rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.map-container iframe {
+    border-radius: .5rem;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+    .contact-container {
+        padding: 3rem;
+        max-width: 90%;
+    }
+    .contact-content {
+        flex-direction: column; /* Stack contact info and form on smaller screens */
+    }
+    .contact-info,
+    .contact-form-main {
+        flex: 1 1 auto; /* Take full width when stacked */
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-page {
+        padding-top: 8rem; /* Adjust for smaller header */
+    }
+    .contact-container {
+        padding: 2.5rem;
+    }
+    .contact-container .heading {
+        font-size: 3rem;
+    }
+    .contact-info h3,
+    .contact-form-main h3,
+    .map-container .map-heading {
+        font-size: 2.2rem;
+    }
+    .contact-info p,
+    .contact-info .info-item p,
+    .contact-form-main .input-group label,
+    .contact-form-main .input-group input,
+    .contact-form-main .input-group textarea {
+        font-size: 1.4rem;
+    }
+    .contact-form-main .btn {
+        font-size: 1.8rem;
+        padding: 1.2rem;
+    }
+}
+
+@media (max-width: 450px) {
+    .contact-page {
+        padding-top: 7rem;
+    }
+    .contact-container {
+        padding: 2rem;
+    }
+    .contact-container .heading {
+        font-size: 2.5rem;
+    }
+    .contact-info h3,
+    .contact-form-main h3,
+    .map-container .map-heading {
+        font-size: 2rem;
+    }
+    .contact-info .info-item i {
+        font-size: 1.8rem;
+        margin-right: 1rem;
+    }
+    .contact-info .share a {
+        height: 4rem;
+        width: 4rem;
+        line-height: 4rem;
+        font-size: 1.8rem;
+    }
+    .contact-form-main .btn {
+        font-size: 1.6rem;
+        padding: 1rem;
+    }
+}

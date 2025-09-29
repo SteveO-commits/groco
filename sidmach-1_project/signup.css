@@ -1,0 +1,137 @@
+
+.signup-page {
+    min-height: 100vh; /* Ensure it takes full viewport height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10rem 2rem 5rem; /* Adjust padding for fixed header and footer */
+    background: #f9f9f9;
+}
+
+.signup-container {
+    background: #fff;
+    padding: 4rem;
+    border-radius: .8rem;
+    box-shadow: var(--box-shadow);
+    width: 100%;
+    max-width: 45rem; /* Max width for the form */
+    text-align: center;
+}
+
+.signup-form-main h3 {
+    font-size: 3rem;
+    color: var(--black);
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+}
+
+.input-group {
+    margin-bottom: 2rem;
+    text-align: left; /* Align labels and inputs to the left */
+}
+
+.input-group label {
+    display: block;
+    font-size: 1.6rem;
+    color: var(--black);
+    margin-bottom: .8rem;
+    font-weight: 500;
+}
+
+.input-group input[type="text"],
+.input-group input[type="email"],
+.input-group input[type="password"] {
+    width: 100%;
+    padding: 1.2rem 1.5rem;
+    font-size: 1.6rem;
+    border: 1px solid var(--border);
+    border-radius: .5rem;
+    color: var(--black);
+    background: #fcfcfc;
+    text-transform: none; /* Override global capitalize for inputs */
+}
+
+.input-group input[type="text"]:focus,
+.input-group input[type="email"]:focus,
+.input-group input[type="password"]:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 .2rem rgba(255, 120, 0, 0.2);
+}
+
+.signup-form-main .btn {
+    width: 100%;
+    padding: 1.5rem;
+    font-size: 2rem;
+    background: var(--orange);
+    color: #fff;
+    border: none;
+    border-radius: .5rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.signup-form-main .btn:hover {
+    background: #e26b02;
+}
+
+.links-bottom {
+    margin-top: 2.5rem;
+    font-size: 1.5rem;
+    color: var(--light-color);
+    display: block; /* Make it a block for better spacing */
+}
+
+.links-bottom a {
+    color: var(--orange);
+    text-decoration: underline;
+}
+
+.links-bottom a:hover {
+    color: var(--black);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .signup-page {
+        padding-top: 8rem; /* Adjust for smaller header */
+    }
+    .signup-container {
+        padding: 3rem;
+        max-width: 90%;
+    }
+    .signup-form-main h3 {
+        font-size: 2.5rem;
+        margin-bottom: 2.5rem;
+    }
+    .input-group label,
+    .input-group input,
+    .links-bottom {
+        font-size: 1.4rem;
+    }
+    .signup-form-main .btn {
+        font-size: 1.8rem;
+        padding: 1.2rem;
+    }
+}
+
+@media (max-width: 450px) {
+    .signup-page {
+        padding-top: 7rem;
+    }
+    .signup-container {
+        padding: 2.5rem;
+    }
+    .signup-form-main h3 {
+        font-size: 2.2rem;
+        margin-bottom: 2rem;
+    }
+    .input-group label,
+    .input-group input,
+    .links-bottom {
+        font-size: 1.3rem;
+    }
+    .signup-form-main .btn {
+        font-size: 1.6rem;
+        padding: 1rem;
+    }
+}

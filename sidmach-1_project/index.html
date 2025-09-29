@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Groco - Fresh & Organic Products</title>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo"> <i class="fas fa-shopping-basket"></i> Groco </a>
+
+        <nav class="navbar">
+            <a href="#home">home</a>
+            <a href="#features">features</a>
+            <a href="#products">products</a>
+            <a href="#categories">categories</a>
+            <a href="#review">review</a>
+            <a href="#blogs">blogs</a>
+        </nav>
+
+        <div class="icons">
+            <div id="menu-btn" class="fas fa-bars"></div>
+                <div id="search-btn" class="fas fa-search"></div>
+                <div id="cart-btn" class="fas fa-shopping-cart">
+                    <span class="cart-count" style="display: none;">0</span>
+                </div>
+            <div id="login-btn" class="fas fa-user"></div>
+        </div>
+
+        <form action="" class="search-form">
+            <input type="search" placeholder="search here..." id="search-box">
+            <label for="search-box" class="fas fa-search"></label>
+        </form>
+
+        <div class="shopping-cart">
+            <div class="cart-items-container">
+            </div>
+            <div class="total"> total : $0.00/- </div>
+            <a href="ch" class="btn" id="checkMEout">checkout</a>
+        </div>
+
+        <form action="" class="login-form">
+            <h3>login now</h3>
+            <input type="email" placeholder="your email" class="box">
+            <input type="password" placeholder="your password" class="box">
+            <p>don't have an account <a href="signup.html">create now!</a></p>
+            <input type="submit" value="login now" class="btn">
+        </form>
+    </header>
+    
+    <section class="home" id="home">
+        <div class="content">
+            <h3>fresh and <span>organic</span> products for you</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum alias voluptas labore est, dolorum tenetur!</p>
+            <a href="#products" class="btnShop">shop now</a>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <h1 class="heading"> our <span>features</span> </h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="images/feature1.png" alt="Fresh And Organic">
+                <h3>fresh and organic</h3>
+                <p class="summary">Good produce. Fresh and Organic with no additional add-on's</p>
+                <button class="read-more">Read More</button>
+                <div class="full-content" style="display: none;">
+                    <p>This is the full content of the article. It includes more details and information.</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="images/feature2.png" alt="Free Delivery">
+                <h3>free delivery</h3>
+                <p class="summary">Lorem ipsum dolnt! Ipsum gruj<br> pragol</p>
+                <button class="read-more">Read More</button>
+                <div class="full-content" style="display: none;">
+                    <p>Lorem ipsum dolor sit amet consectetur adimque?</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="images/feature3.png" alt="Easy Payments"> 
+                <h3>easy payments</h3>
+                <p class="summary">Lore ex sed quia alquos reicibus at necessitatibus facilis!</p>
+                <button class="read-more">Read More</button>
+                <div class="full-content" style="display: none;">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elitdae!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <h1 class="heading"> our <span>products</span> </h1>
+        <div class="product-carousel-wrapper">
+            <button class="scroll-btn left" id="product-prev-btn"><i class="fas fa-chevron-left"></i></button>
+            <div class="product-container">
+                <a href="fresh-orange.html">
+                    <div class="box" data-id="product-1" data-name="Fresh Orange" data-price="4.99" data-image="images/product1.png">
+                        <img src="images/product1.png" alt="Fresh Orange">
+                        <h3>fresh orange</h3>
+                        <div class="price">$2.99</div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <a href="#" class="btn add-to-cart-btn">add to cart</a>
+                    </div>
+                </a>
+
+                <a href="fresh-onion.html">
+                    <div class="box" data-id="product-2" data-name="Fresh Onion" data-price="4.99" data-image="images/product2.png">
+                        <img src="images/product2.png" alt="Fresh Onion">
+                        <h3>fresh onion</h3>
+                        <div class="price">$4.99</div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <a href="#" class="btn add-to-cart-btn">add to cart</a>
+                    </div>
+                </a>
+
+                <a href="fresh-meat.html">
+                    <div class="box" data-id="product-3" data-name="Fresh Meat" data-price="9.99" data-image="images/product3.png">
+                        <img src="images/product3.png" alt="Fresh Meat">
+                        <h3>fresh meat</h3>
+                        <div class="price">$9.99</div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <a href="#" class="btn add-to-cart-btn">add to cart</a>
+                    </div>
+                </a>
+
+                <a href="fresh-cabbage.html">
+                    <div class="box" data-id="product-4" data-name="Fresh Cabbage" data-price="4.99" data-image="images/product4.png">
+                        <img src="images/product4.png" alt="Fresh Cabbage">
+                        <h3>fresh cabbage</h3>
+                        <div class="price">$4.99</div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <a href="#" class="btn add-to-cart-btn">add to cart</a>
+                    </div>
+                </a>
+
+                <a href="fresh-potato.html">
+                    <div class="box" data-id="product-5" data-name="Fresh Potato" data-price="5.99" data-image="images/product7.png">
+                        <img src="images/product7.png" alt="Fresh Potato">
+                        <h3>fresh potato</h3>
+                        <div class="price">$5.99</div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <a href="#" class="btn add-to-cart-btn">add to cart</a>
+                    </div>
+                </a>
+
+                <a href="fresh-avocado.html">
+                    <div class="box" data-id="product-6" data-name="Fresh Avocado" data-price="5.99" data-image="images/product8.png">
+                        <img src="images/product8.png" alt="Fresh Avocado">
+                        <h3>fresh avocado</h3>
+                        <div class="price">$5.99</div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <a href="#" class="btn add-to-cart-btn">add to cart</a>
+                    </div>
+                </a>
+
+                <a href="fresh-carrot.html">
+                    <div class="box" data-id="product-7" data-name="Fresh Carrot" data-price="2.99" data-image="images/product5.png">
+                        <img src="images/product5.png" alt="Fresh Carrot">
+                        <h3>fresh carrot</h3>
+                        <div class="price">$2.99</div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <a href="#" class="btn add-to-cart-btn">add to cart</a>
+                    </div>
+                </a>
+
+                <a href="green-lemon.html">
+                    <div class="box" data-id="product-8" data-name="Green Lemon" data-price="3.99" data-image="images/product6.png">
+                        <img src="images/product6.png" alt="Green Lemon">
+                        <h3>green lemon</h3>
+                        <div class="price">$3.99</div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <a href="#" class="btn add-to-cart-btn">add to cart</a>
+                    </div>
+                </a>
+            </div>
+            <button class="scroll-btn right" id="product-next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <section class="categories" id="categories">
+        <h1 class="heading"> product <span>categories</span> </h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="images/category1.png" alt="Organic Vegetables">
+                <h3>organic vegitables</h3>
+                <p>upto 45% off</p>
+                <button class="read-more">Read More</button>
+                <div class="full-content" style="display: none;">
+                    <p>This is the full content of the article. It includes more details and information.</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="images/category2.png" alt="Fresh Fruits">
+                <h3>fresh fruits</h3>
+                <p>upto 45% off</p>
+                <button class="read-more">Read More</button>
+                <div class="full-content" style="display: none;">
+                    <p>This is the full content of the article. It includes more details and information.</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="images/category3.png" alt="Dairy Products">
+                <h3>dairy products</h3>
+                <p>upto 45% off</p>
+                <button class="read-more">Read More</button>
+                <div class="full-content" style="display: none;">
+                    <p>This is the full content of the article. It includes more details and information.</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="images/category4.png" alt="Fresh Meat">
+                <h3>fresh meat</h3>
+                <p>upto 45% off</p>
+                <button class="read-more">Read More</button>
+                <div class="full-content" style="display: none;">
+                    <p>This is the full content of the article. It includes more details and information.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="review" id="review">
+        <h1 class="heading"> customer's <span>review</span> </h1>
+        <div class="review-carousel-wrapper">
+            <button class="scroll-btn left" id="review-prev-btn"><i class="fas fa-chevron-left"></i></button>
+            <div class="review-slider">
+                <div class="box-wrapper">
+                    <div class="box">
+                        <img src="images/pic-2.jpeg" alt="Frankllin Bennett">
+                        <p>Lorem, ipsum dolor. Minus Est Id.</p>
+                        <h3>Frankllin Bennett</h3>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="images/pic-1.png" alt="John Doe">
+                        <p>Ipsum dolor sit amet consectetur <br> Veritatis Minus Est Id.</p>
+                        <h3>John Doe</h3>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="images/pic-3.png" alt="Caitlyn Monroe">
+                        <p>Lorem, ipsum dolor sit<br>Amet consectetur adipisiciatis<br> Minus Est Id.</p>
+                        <h3>Caitlyn Monroe</h3>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="images/pic-4.jpeg" alt="Benny Roberts">
+                        <p>Cumque Veritatis Minus Est Id.</p>
+                        <h3>Benny Roberts</h3>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="scroll-btn right" id="review-next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+    
+    <section class="blogs" id="blogs">
+        <h1 class="heading"> our <span>blogs</span> </h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="images/blog-1.jpeg" alt="Blog Post 1">
+                <div class="content">
+                    <div class="icons">
+                        <a href="#"> <i class="fas fa-user"></i> by admin </a>
+                        <a href="#"> <i class="fas fa-calendar"></i> 1st may, 2021 </a>
+                    </div>
+                    <h3>fresh and organic vegitables and fruits</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident, Non?</p>
+                    <button class="read-more">Read More</button>
+                <div class="full-content" style="display: none;">
+                    <p>This is the full content of the article. It includes more details and information.</p>
+                </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="images/blog-2.jpeg" alt="Blog Post 2">
+                <div class="content">
+                    <div class="icons">
+                        <a href="#"> <i class="fas fa-user"></i> by admin </a>
+                        <a href="#"> <i class="fas fa-calendar"></i> 1st may, 2021 </a>
+                    </div>
+                    <h3>fresh and organic vegitables and fruits</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident, Non?</p>
+                    <button class="read-more">Read More</button>
+                <div class="full-content" style="display: none;">
+                    <p>This is the full content of the article. It includes more details and information.</p>
+                </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="images/blog-3.jpeg" alt="Blog Post 3">
+                <div class="content">
+                    <div class="icons">
+                        <a href="#"> <i class="fas fa-user"></i> by admin </a>
+                        <a href="#"> <i class="fas fa-calendar"></i> 1st may, 2021 </a>
+                    </div>
+                    <h3>fresh and organic vegitables and fruits</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident, Non?</p>
+                    <button class="read-more">Read More</button>
+                <div class="full-content" style="display: none;">
+                    <p>This is the full content of the article. It includes more details and information.</p>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="footer">
+        <div class="box-container">
+            <div class="box2">
+                <h3>Groco <i class="fas fa-shopping-basket"></i> </h3>
+                <p style="text-align: left;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, Mollitia.</p><br>
+                <div class="share">
+                    <a href="#" class="fab fa-facebook-f"></a>
+                    <a href="#" class="fab fa-twitter"></a>
+                    <a href="#" class="fab fa-instagram"></a>
+                    <a href="#" class="fab fa-linkedin"></a>
+                </div>
+            </div>
+
+            <div class="box">
+                <h3 style="padding-bottom: 16px;">contact info</h3>
+                <a href="#" class="info"> <i class="fas fa-phone" style="color: orange;"></i> +123-456-7890 </a>
+                <br>
+                <br>
+                <a href="#" class="info"> <i class="fas fa-phone" style="color: orange;"></i> +111-222-3333 </a>
+                <br>
+                <br>
+                <a href="#" class="info"> <i class="fas fa-envelope" style="color: orange;"></i> itsme@gmail.com </a>
+                <br>
+                <br>
+                <a href="#" class="info"> <i class="fas fa-map-marker-alt" style="color: orange;"></i> Lagos,  Nigeria - 014268 </a>
+            </div>
+
+            <div class="box">
+                <h3 style="padding-bottom: 16px;">quick links</h3>
+                <a href="index.html#home" class="links"> <i class="fas fa-arrow-right" style="color: orange;"></i> home </a>
+                <br>
+                <a href="index.html#features" class="links"> <i class="fas fa-arrow-right" style="color: orange;"></i> features </a>
+                <br>
+                <a href="index.html#products" class="links"> <i class="fas fa-arrow-right" style="color: orange;"></i> products </a>
+                <br>
+                <a href="index.html#categories" class="links"> <i class="fas fa-arrow-right" style="color: orange;"></i> categories </a>
+                <br>
+                <a href="index.html#review" class="links"> <i class="fas fa-arrow-right" style="color: orange;"></i> review </a>
+                <br>
+                <a href="index.html#blogs" class="links"> <i class="fas fa-arrow-right" style="color: orange;"></i> blogs </a>
+                <br>
+                <a href="contact.html" class="links"> <i class="fas fa-arrow-right" style="color: orange;"></i> contact </a>
+            </div>
+
+            <div class="box">
+                <h3>newsletter</h3>
+                <p style="text-align: left;">subscribe for latest updates</p>
+                <input type="email" placeholder="your email" class="box_newsletter">
+                <input type="submit" value="subscribe" class="btn">
+            </div>
+        </div>
+
+        <div class="credit"> created by <span> It's me</span> | all rights reseved </div>
+    </section>
+    
+    <script src="cart.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>

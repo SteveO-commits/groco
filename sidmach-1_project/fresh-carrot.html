@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="product-trial.css">
+    <title>Fresh Carrot</title>
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo"> <i class="fas fa-shopping-basket"></i> Groco </a>
+
+        <nav class="navbar">
+            <a href="index.html#home">home</a>
+            <a href="index.html#features">features</a>
+            <a href="index.html#products">products</a>
+            <a href="index.html#categories">categories</a>
+            <a href="index.html#review">review</a>
+            <a href="index.html#blogs">blogs</a>
+        </nav>
+
+        <div class="icons">
+            <div id="menu-btn" class="fas fa-bars"></div>
+            <div id="search-btn" class="fas fa-search"></div>
+            <div id="cart-btn" class="fas fa-shopping-cart">
+                <span class="cart-count" style="display: none;">0</span>
+            </div>
+            <div id="login-btn" class="fas fa-user"></div>
+        </div>
+
+        <form action="" class="search-form">
+            <input type="search" placeholder="search here..." id="search-box">
+            <label for="search-box" class="fas fa-search"></label>
+        </form>
+
+        <div class="shopping-cart">
+            <div class="cart-items-container">
+            </div>
+            <div class="total"> total : $0.00/- </div>
+            <a href="#" class="btn" id="checkMEout">checkout</a>
+        </div>
+
+        <form action="" class="login-form">
+            <h3>login now</h3>
+            <input type="email" placeholder="your email" class="box">
+            <input type="password" placeholder="your password" class="box">
+            <p>don't have an account <a href="signup.html">create now!</a></p>
+            <input type="submit" value="login now" class="btn">
+        </form>
+    </header>
+
+    <main class="product-main-content">
+        <section class="product-hero">
+            <div class="product-visuals">
+                <img src="images/product5.png" alt="Fresh Carrot" class="main-product-image">
+            </div>
+
+            <div class="product-info-sidebar">
+                <h1 class="product-title">Fresh Carrot</h1>
+                <p class="product-tagline">Crunchy, Sweet, and Nutritious!</p>
+                
+                <div class="product-price-section">
+                    <span class="current-price">$2.99</span>
+                </div>
+
+                <div class="product-description-full">
+                    <h3>Description</h3>
+                    <p>Fresh carrots are a great source of vitamins and minerals. Their sweet flavor and crisp texture make them perfect for salads, snacks, and cooking. Enjoy them raw or cooked for a nutritious addition to any meal.</p>
+                </div>
+
+                <!-- QUANTITY SELECTOR -->
+                <div class="quantity-selector">
+                    <h3>Quantity</h3>
+                    <div class="quantity-input-group">
+                        <button class="quantity-btn decrement-btn">-</button>
+                        <input type="number" id="product-quantity" class="quantity-input" value="1" min="1" max="99">
+                        <button class="quantity-btn increment-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="delivery-options">
+                    <h3>Choose Your Delivery</h3>
+                    <label class="delivery-option-card">
+                        <input type="radio" name="delivery" value="monthly" checked>
+                        <div class="card-content">
+                            <span class="delivery-type">Monthly Delivery</span>
+                            <span class="save-badge save-15">SAVE 15%</span>
+                            <span class="shipping-info">+ FREE SHIPPING</span>
+                            <p class="delivery-details">1-month supply delivered each month</p>
+                        </div>
+                    </label>
+                    <label class="delivery-option-card">
+                        <input type="radio" name="delivery" value="3-month">
+                        <div class="card-content">
+                            <span class="delivery-type">3-Month Delivery</span>
+                            <span class="save-badge save-20">SAVE 20%</span>
+                            <span class="shipping-info">+ FREE SHIPPING</span>
+                            <p class="delivery-details">3-month supply delivered every 3 months</p>
+                        </div>
+                    </label>
+                </div>
+
+                <button class="add-to-cart-btn btn-primary">Add to Cart - $2.99</button>
+            </div>
+        </section>
+
+        <section class="info-faq-section">
+            <div class="container">
+                <h2 class="section-heading">INFO + FAQ</h2>
+                <details class="accordion-item">
+                    <summary class="accordion-summary">What are the health benefits of Fresh Carrots?</summary>
+                    <div class="accordion-content">
+                        <p>Fresh carrots are rich in beta-carotene, fiber, vitamin K1, potassium, and antioxidants. They are known for promoting good vision and boosting the immune system.</p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-summary">How should I store Fresh Carrots?</summary>
+                    <div class="accordion-content">
+                        <p>Store fresh carrots in the refrigerator in a perforated bag or container. They can last for several weeks when kept cool and dry.</p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-summary">Are Fresh Carrots organic?</summary>
+                    <div class="accordion-content">
+                        <p>Yes, our Fresh Carrots are sourced from certified organic farms, ensuring they are free from pesticides and harmful chemicals.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <section class="supplement-facts-section">
+            <div class="container">
+                <h2 class="section-heading">Nutrition Facts</h2>
+                <details class="accordion-item">
+                    <summary class="accordion-summary">Serving Size: 1 Medium Carrot (approx. 61g)</summary>
+                    <div class="accordion-content nutrition-table">
+                        <table>
+                            <tr><td>Calories</td><td>25</td></tr>
+                            <tr><td>Total Fat</td><td>0.1g</td></tr>
+                            <tr><td>Sodium</td><td>45mg</td></tr>
+                            <tr><td>Total Carbohydrate</td><td>6g</td></tr>
+                            <tr><td>  Dietary Fiber</td><td>1.5g</td></tr>
+                            <tr><td>  Total Sugars</td><td>2.9g</td></tr>
+                            <tr><td>Protein</td><td>0.6g</td></tr>
+                            <tr><td>Vitamin A</td><td>509µg (56% DV)</td></tr>
+                        </table>
+                        <p class="small-text">*Percent Daily Values are based on a 2,000 calorie diet.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <section class="client-reviews-section">
+            <div class="container">
+                <h2 class="section-heading">Client Reviews</h2>
+                <div class="overall-rating">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span class="review-count">253 REVIEWS</span>
+                </div>
+
+                <div class="reviews-list"></div>
+
+                <div class="pagination">
+                    <a href="#" class="active">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#">4</a>
+                    <a href="#">5</a>
+                </div>
+                <button class="btn-secondary leave-review-btn">Leave a Review</button>
+            </div>
+        </section>
+
+        <section class="related-products-section">
+            <div class="container">
+                <h2 class="section-heading">You Might Also Like</h2>
+                <button class="scroll-btn left" id="product-prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <div class="product-grid">
+                    <a href="fresh-orange.html" class="related-product-card">
+                        <img src="images/product1.png" alt="Fresh Orange">
+                        <h3>Fresh Orange</h3>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="price">$0.99</div>
+                    </a>
+                    <a href="fresh-onion.html" class="related-product-card">
+                        <div class="box" data-id="product-2" data-name="Fresh Onion" data-price="4.99" data-image="images/product2.png">
+                            <img src="images/product2.png" alt="Fresh Onion">
+                            <h3>fresh onion</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="price">$4.99</div>
+                        </div>
+                    </a>
+
+                    <a href="fresh-meat.html" class="related-product-card">
+                        <div class="box" data-id="product-3" data-name="Fresh Meat" data-price="9.99" data-image="images/product3.png">
+                            <img src="images/product3.png" alt="Fresh Meat">
+                            <h3>fresh meat</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="price">$9.99</div>
+                        </div>
+                    </a>
+
+                    <a href="fresh-cabbage.html" class="related-product-card">
+                        <div class="box" data-id="product-4" data-name="Fresh Cabbage" data-price="4.99" data-image="images/product4.png">
+                            <img src="images/product4.png" alt="Fresh Cabbage">
+                            <h3>fresh cabbage</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="price">$4.99</div>
+                        </div>
+                    </a>
+
+                    <a href="fresh-potato.html" class="related-product-card">
+                        <div class="box" data-id="product-5" data-name="Fresh Potato" data-price="5.99" data-image="images/product7.png">
+                            <img src="images/product7.png" alt="Fresh Potato">
+                            <h3>fresh potato</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="price">$5.99</div>
+                        </div>
+                    </a>
+
+                    <a href="fresh-avocado.html" class="related-product-card">
+                        <div class="box" data-id="product-6" data-name="Fresh Avocado" data-price="5.99" data-image="images/product8.png">
+                            <img src="images/product8.png" alt="Fresh Avocado">
+                            <h3>fresh avocado</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="price">$5.99</div>
+                        </div>
+                    </a>
+
+                    <a href="green-lemon.html" class="related-product-card">
+                        <div class="box" data-id="product-2" data-name="Fresh Onion" data-price="4.99" data-image="images/product2.png">
+                            <img src="images/product6.png" alt="Fresh Onion">
+                            <h3>green lemon</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="price">$4.99</div>
+                        </div>
+                    </a>
+                </div>
+                <button class="scroll-btn right" id="product-next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <div class="container">
+                <p>Sign up to receive our emails and enjoy 25% off your first order.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email Address" class="newsletter-input">
+                    <button type="submit" class="btn-primary">Sign Up</button>
+                </form>
+                <div class="social-icons">
+                    <a href="#" class="fab fa-facebook-f"></a>
+                    <a href="#" class="fab fa-instagram"></a>
+                    <a href="#" class="fab fa-tiktok"></a>
+                    <a href="#" class="fab fa-youtube"></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; Created by <span> It's me</span> | All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="product-trial.js"></script>
+</body>
+</html>
